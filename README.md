@@ -1,16 +1,69 @@
-# React + Vite
+# 🎯 My Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern personal portfolio website showcasing my skills and projects.
 
-Currently, two official plugins are available:
+## 🔧 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** - Component-based UI
+- **Vite** - Fast build tool & dev server
+- **Tailwind CSS** - Responsive styling
+- **Lucide Icons** - Clean, scalable icons
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ✅ Fully responsive (mobile, tablet, desktop)
+- ✅ Fixed header with hamburger navigation
+- ✅ Smooth section-based navigation
+- ✅ Professional circular image cards
+- ✅ Clean, modern UI with Tailwind CSS
+- ✅ Fast performance with Vite
 
-## Expanding the ESLint configuration
+## 📂 Sections
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Home** - Hero section with profile
+2. **About** - Background & introduction
+3. **Skills** - Technical expertise
+4. **Projects** - Portfolio showcase
+5. **Education** - Degrees & achievements
+6. **Contact** - Get in touch
+
+## 🚀 Quick Start
+
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## 📁 Project Structure
+
+```
+src/
+├── components/  # All page sections
+├── assets/      # Images
+├── App.jsx      # Main component
+└── index.css    # Tailwind styles
+```
+
+## 💼 Skills Demonstrated
+
+- React functional components & hooks
+- Responsive design patterns
+- Component composition & reusability
+- State management (useState)
+- CSS-in-JS with Tailwind
+- Modern build tools (Vite)
+- Git version control
+
+## 🌐 Live Demo
+
+(https://athierry8.github.io/my-portfolio/)
+
+---
+
+**Built by Thierry Abanenatwe** | [GitHub](https://github.com/AThierry8/my-portfolio)
